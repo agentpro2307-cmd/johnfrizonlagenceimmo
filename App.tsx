@@ -9,7 +9,7 @@ const whatsapp = 'https://wa.me/33634162716?text=Bonjour%20John%2C%20j%E2%80%99a
 const socials = [
   ['YouTube', 'https://www.youtube.com/@JohnFrizonLagenceimmo'],
   ['Telegram', 'https://t.me/lagenceimmo01'],
-  ['Instagram', 'https://www.instagram.com/john_lagence_immo'],
+  ['Instagram', 'https://www.instagram.com/john_frizon_immo/'],
   ['Facebook', 'https://www.facebook.com/profile.php?id=61578031168900'],
   ['LinkedIn', 'https://www.linkedin.com/in/john-frizon-l%E2%80%99agence-immo-8a749a2b6'],
 ];
