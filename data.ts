@@ -198,7 +198,7 @@ export const soldProperties: SoldProperty[] = [
   {
     id: 7,
     title: "Appartement 5 pièces 112m²",
-    commune: "Peron (01630)",
+    commune: "Péron (01630)",
     soldInDays: 90,
     exclusivite: true,
     images: [
@@ -211,7 +211,7 @@ export const soldProperties: SoldProperty[] = [
    {
     id: 8,
     title: "Appartement 2 pièces 34m²",
-    commune: "Saint Jean de Gonvilles (01630)",
+    commune: "Saint-Jean-de-Gonville (01630)",
     soldInDays: 60,
     exclusivite: false,
     images: [
@@ -225,7 +225,7 @@ export const soldProperties: SoldProperty[] = [
   {
     id: 9,
     title: "Appartement 3 pièces 61m²",
-    commune: "Saint Genis-Pouilly (01630)",
+    commune: "Saint-Genis-Pouilly (01630)",
     soldInDays: 45,
     exclusivite: true,
     images: [
