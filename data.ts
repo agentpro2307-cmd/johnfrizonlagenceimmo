@@ -61,20 +61,6 @@ export const properties: Property[] = [
     url: "https://www.leboncoin.fr/ad/ventes_immobilieres/3217271271",
      badges: ["sous compromis"],
   },   
-  {
-   id: 2,
-    title: "Grange rénovée 7 pièces 203 m²",
-    price: 829000,
-    location: "Léaz (01200)",
-    beds: 0,
-    baths: 0,
-    sqft: 203,
-    type: "Gamme Luxe",
-    imageUrl: "/images/grange.png",
-    url: "https://www.leboncoin.fr/ad/ventes_immobilieres/3165039229",
-    status: "",
-    badges: ["Exclusivité"],
-  },
   
   
 ];
