@@ -6,5 +6,5 @@ export function formDestination(data: FormData) {
     data.set('_subject', 'Nouvelle demande d’estimation');
     return 'https://formspree.io/f/maejazgp';
   }
-  return 'https://formspree.io/f/xykdkwwz';
+  return 'https://formspree.io/f/xnpvlkqv';
 }
