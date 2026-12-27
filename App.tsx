@@ -3,7 +3,7 @@ import { properties, soldProperties, testimonials } from './data';
 import FormModal from './FormModal';
 import './styles.css';
 
-const asset = (name: string) => `${import.meta.env.BASE_URL}${name.replace(/^\//, '')}`;
+const asset = (name: string) => `./${name.replace(/^\//, '')}`;
 const google = 'https://share.google/W88xH5Ia5z72cMdV1';
 const whatsapp = 'https://wa.me/33634162716?text=Bonjour%20John%2C%20j%E2%80%99ai%20un%20projet%20immobilier%20dans%20le%20Pays%20de%20Gex.';
 const socials = [
